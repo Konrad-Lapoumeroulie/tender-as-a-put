@@ -1,0 +1,24 @@
+company,ticker,offer,last_day,scale,amf_decision,amf_result,note
+Oregé,OREGE.PA,4.20,2014-03-06,offer_period,214C0269,214C0365,
+Générale de Santé,GDS.PA,16.00,2014-11-13,offer_period,214C2246,214C2388,exceptional dividend paid in December 2014 is added back
+CFI,CFI.PA,1.06,2015-01-09,1,214C2672,215C0065,company emptied of its assets before the offer
+Foncière des Murs,COVH.PA,23.00,2015-06-09,0.9642,215C0375,215C0806,scale is Yahoo's 2015 dividend divided by the 1.55 actually paid
+Emme,SFPI.PA,3.20,2015-07-23,1,215C0995,215C1123,seven shares bought in the offer; now Groupe SFPI
+Cegereal,VTR.PA,35.65,2016-01-25,offer_period,216C0063,216C0264,now Vitura
+Euromedis,ALEMG.PA,7.01,2017-03-21,1,217C0184,217C0692,
+Les Nouveaux Constructeurs,BASS.PA,35.00,2016-11-18,1,216C2490,216C2611,now Bassac
+Paref,PAR.PA,73.00,2017-10-18,1,217C2310,217C2457,
+Parrot,PARRO.PA,3.20,2019-05-07,1,219C0397,219C0760,
+NR21,NR21.PA,1.13,2019-11-06,100,219C2044,219C2218,100 shares merged into 1 in 2021
+Financière Marjos,FINM.PA,0.10,2019-12-05,1,219C2360,219C2615,
+Prado-Carénage,ALTPC.PA,27.00,2022-05-06,1,222C0844,222C1075,
+Intrasense,ALINS.PA,0.44,2023-06-07,1,223C0536,223C0843,
+Olympique Lyonnais,OLG.PA,3.00,2023-08-02,1,223C1125,223C1244,
+Chargeurs,BGO.PA,12.00,2024-04-03,1,224C0203,224C0486,now Belgrano
+Lexibook,LXB.SG,4.00,2025-01-09,1,224C2190,225C0088,Stuttgart price: no Paris history before 2026
+Verallia,VRLA.PA,28.30,2025-08-13,1,225C0929,225C1396,
+Altamir,LTA.PA,27.44,2025-09-26,1,225C1529,225C1654,28.50 less the 1.06 dividend detached on the last day
+AgroGeneration,ALAGR.PA,0.033,2025-10-27,110,225C1734,225C1823,110 shares merged into 1 in 2026
+Vinpai,ALVIN.PA,3.60,2026-07-06,1,226C0866,226C1013,
+Pizzorno,GPE.PA,62.50,2026-11-10,1,226C1881,226C2050,
+Fnac Darty,FNAC.PA,35.00,2026-11-25,1,226C0644,226C2181,36 less the 1.00 dividend
